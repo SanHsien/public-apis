@@ -34,6 +34,14 @@ Baseline 代表「已審查」，不代表「全部已合併」。
 
 `README.md` 新條目直接同步，不必翻譯。同步時保留檔案最上方的「Maintained fork」說明（見 `FORK.md`）。若上游改了 `scripts/validate/` 或 GitHub Actions，才需要核對本 fork 的 Windows gate 是否仍能跑。
 
+## 2026-12-26：審至 `3a41692`
+
+- commit：`48c3fcf..3a41692`，只動 `README.md`（+31/-0，目錄新增）。三方套用；新增行掃過隱藏字元、腳本連結與提示詞注入字樣，無命中。
+- PR：`#10928..#10947`，已合併的隨 commit 抵達；開啟的目錄投稿不收。#10935（91 個自動產生的研究檔）與 #10940 未合併，不收。
+- issue：#10944 是垃圾內容。
+
+水位已寫入 `tools/upstream_baseline.json`：commit `3a41692979ac7ae6ea283265f237d3e13df79bff`、PR #10947、issue #10944。
+
 ## 2026-11-09：審至 `8870667`
 
 - commit：`2676ca4..8870667` 共 195 筆，只動 `README.md`（+97/-0，策展結果）；套用上游增量並保留「Maintained fork」說明，與 `upstream/master` 只差該 4 行。
