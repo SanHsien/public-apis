@@ -399,3 +399,10 @@ bug 就送回去」涵蓋的情況——要回貢需要維護者在當次對話�
 ## 2026-11-21 dependency freshness 失敗
 
 CI push 執行 needs_attention=true：PyYAML 6.0.4、certifi 2026.11.20 同日發布而標為 REVIEW UPDATE（markdown-it-py 本來就是 HELD）。本機檢查器結束碼恆為 0，要看 needs_attention 輸出才準。處置：certifi 升到 2026.11.20（dev_check 全綠）；PyYAML 依 pytest 前例保留最低相容版 6.0.3 並加 freshness-hold。
+
+## 2026-12-25 上游同步到 `48c3fcf`（1,090 筆 commit）
+
+- `README.md` 三方套用，保留本 fork 的贊助徽章與說明。新增行掃過隱藏字元、腳本連結與提示詞注入字樣，無命中。
+- 三支上游 workflow 從 Python 3.8（已停止支援）與舊版 Actions 換到 3.12 與新版：採用。
+- PR #8885–#10927（1,971 筆：391 merged、1,500 open、80 closed）：已合併的經 commit 軸抵達；開啟的投稿與目錄勘誤屬上游策展，不收。驗證腳本修正 #10202、#10581、#10582、#10583、#10627、#10643、#10644、#9815、#9888 等上游合併再評估，觸發條件是上游合併或本 fork 的檢查遇到對應缺陷。
+- issue #8886–#10838：目錄勘誤與投稿，由上游處理。

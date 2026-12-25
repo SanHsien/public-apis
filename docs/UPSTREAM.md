@@ -235,3 +235,7 @@ python scripts/validate/format.py README.md   →  557 行錯誤, exit 1
 **同步引入一個上游自己的格式缺陷**：`format.py` findings 47 → 48，多的是
 `Science & Math` 區段 `NASA InSight` 排在 `NASA ADS` 之前。本 fork 不自行修正（改了下次同步會
 衝突，且本 fork 的 gate 不跑 `format.py`）。逐項理由見 [`DECISIONS.md`](DECISIONS.md) 同日條目。
+
+## 2026-12-25：commit `8870667` → `48c3fcf`、PR #10927、issue #10838
+
+只同步 `README.md` 的目錄內容。理由見 [`DECISIONS.md`](DECISIONS.md) 同日條目。
