@@ -417,3 +417,9 @@ CI push 執行 needs_attention=true：PyYAML 6.0.4、certifi 2026.11.20 同日�
 維護者只使用 Windows（2026-12-22 決定不維護 macOS 與 Linux）。Linux 測試矩陣已移除，Windows 用最低版 Python 3.12 與最新版 3.14 各跑一次 `tools/dev_check.ps1`；中間版本不再逐一測。上面或下面仍提到 Ubuntu 的舊決定只供追溯。CodeQL、上游檢查與相依檢查留在 Linux runner，因為它們與平台無關。
 
 **重審條件**：要在 Linux 或 macOS 上實際使用時。
+
+## 2026-12-26：上游 PR #10948–#10985
+
+- 目錄新增項目都還沒合併，依既有做法不先收，等進入上游 `master` 後隨 README 同步。
+- **#10965**：重複分類標題的處理，本 fork 的目錄沒有重複標題，等合併。
+- **#10966**：更新 `scripts/requirements.txt`。本 fork 自行維護這個檔（2026-11-21），不套用。
