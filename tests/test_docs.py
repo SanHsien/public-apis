@@ -87,8 +87,9 @@ def test_non_fork_workflows_have_repo_guard() -> None:
 
 def test_ci_covers_python_314() -> None:
     ci = (ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8")
-    assert "3.14" in ci
-    assert "windows" in ci.lower()
+    assert 'python-version: ["3.12", "3.14"]' in ci
+    assert "runs-on: windows-latest" in ci
+    assert "ubuntu" not in ci.lower()
 
 
 def test_fork_ci_does_not_gate_the_catalog_format() -> None:

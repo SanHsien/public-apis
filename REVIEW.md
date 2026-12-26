@@ -2,7 +2,7 @@
 
 - Review date: 2026-11-20（增量審查 `5127e078..605a1a4d`）；修復狀態更新 2026-11-24
 - Earlier review: 2026-08-22（R-01～R-10，狀態併入下表）
-- Primary environment: Windows 11、PowerShell、Python 3.14.10（本機 `.venv`）、CI Ubuntu 3.12／3.14、Windows 3.14
+- Primary environment: Windows 11、PowerShell、Python 3.14.10（本機 `.venv`）、CI Windows 3.12 與 3.14
 - Status: 維護骨架可用；API 目錄與 `scripts/validate/` 未改寫；fork 可修的項目都已修，canonical 工具的項目交回 `repo-fleet-ops`
 
 ## 結論
