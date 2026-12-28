@@ -423,3 +423,11 @@ CI push 執行 needs_attention=true：PyYAML 6.0.4、certifi 2026.11.20 同日�
 - 目錄新增項目都還沒合併，依既有做法不先收，等進入上游 `master` 後隨 README 同步。
 - **#10965**：重複分類標題的處理，本 fork 的目錄沒有重複標題，等合併。
 - **#10966**：更新 `scripts/requirements.txt`。本 fork 自行維護這個檔（2026-11-21），不套用。
+
+## 2026-12-28：`validate_links.yml` 只留手動
+
+GitHub 會因 Actions 用量停用整個 fork（近期已有數個 fork 遇到），所以先關掉沒有作用的觸發。改檔而不是用 `gh workflow disable`：按網頁的 Enable 會把停用的 workflow 一起重新打開。
+
+它每天觸發一次，但工作限定在上游執行，兩週 15 次全部是「略過」。
+
+**還原**：把該檔的 `on:` 改回上游版本。

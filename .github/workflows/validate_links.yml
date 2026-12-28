@@ -1,9 +1,8 @@
 name: "Validate links"
 
+# Fork patch: manual only. The job below only runs upstream, so every scheduled run here was skipped. See docs/DECISIONS.md, 2026-12-28.
 on:
   workflow_dispatch:
-  schedule:
-    - cron:  '0 0 * * *'
 
 env:
   FILENAME: README.md
