@@ -247,3 +247,8 @@ python scripts/validate/format.py README.md   →  557 行錯誤, exit 1
 ## 2026-12-25：commit `8870667` → `48c3fcf`、PR #10927、issue #10838
 
 只同步 `README.md` 的目錄內容。理由見 [`DECISIONS.md`](DECISIONS.md) 同日條目。
+
+## 2026-12-30：審至 `549fabe`
+
+- commit：`3a41692..549fabe`，94 筆只動 `README.md`（+47/-1），三方套用。
+- PR：**#11210**、issue：**#11125**。理由見 [`DECISIONS.md`](DECISIONS.md) 同日段落。
