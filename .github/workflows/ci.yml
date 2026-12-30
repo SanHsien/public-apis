@@ -3,6 +3,16 @@ name: CI
 on:
   push:
     branches: [main]
+    # Record-only pushes are skipped; pull requests stay unfiltered for the required checks.
+    paths-ignore:
+      - AGENTS.md
+      - FORK.md
+      - REVIEW.md
+      - ROADMAP.md
+      - docs/DECISIONS.md
+      - docs/DEVELOPMENT.md
+      - docs/UPSTREAM.md
+      - tools/upstream_baseline.json
   pull_request:
     branches: [main]
   workflow_dispatch:
